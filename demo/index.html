@@ -260,7 +260,7 @@ for(let i=0;i<62;i++){
 const labelHost=document.getElementById('labels');
 const labelEls=[];
 [1,2,3,4,5,6].forEach((li,k)=>{
-  const side=k%2===0?-1:1;
+  const side=k===4?1:(k%2===0?-1:1);
   const w=document.createElement('div'); w.className='lab';
   const line=document.createElement('div'); line.className='line';
   const dot=document.createElement('div'); dot.className='dot';
